@@ -1,5 +1,4 @@
 # HeaderScope
-![HeaderScpe Demo](HeaderScope.png)
 
 **MatthewSec WebSec Toolkit**
 
@@ -75,6 +74,8 @@ python3 headerscope.py -h
 ```
 
 ## Example Output
+
+![HeaderScpe Demo](HeaderScope.png)
 
 HeaderScope displays:
 
