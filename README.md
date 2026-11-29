@@ -1,4 +1,5 @@
 # HeaderScope
+![HeaderScope Demo](tool.png)
 
 **MatthewSec WebSec Toolkit**
 
